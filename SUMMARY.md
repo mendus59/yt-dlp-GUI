@@ -68,7 +68,7 @@ when `docs/embed/project.json` changes.
 **Option 1: drop-in card (recommended).** Paste anywhere in your HTML:
 
 ```html
-<script src="https://mendus59.github.io/yt-dlp-GUI/embed/embed.js" defer></script>
+<script src="https://patmendus.com/yt-dlp-GUI/embed/embed.js" defer></script>
 <ytdlp-gui-card></ytdlp-gui-card>
 ```
 
@@ -78,11 +78,11 @@ The card's styles are isolated in a shadow root, so they won't clash with your s
 **Option 2: iframe** (for site builders that block scripts, such as some Wix/Squarespace plans):
 
 ```html
-<iframe src="https://mendus59.github.io/yt-dlp-GUI/embed/card.html?theme=auto"
+<iframe src="https://patmendus.com/yt-dlp-GUI/embed/card.html?theme=auto"
         title="YT Downloader" style="width:100%;max-width:660px;height:420px;border:0"></iframe>
 ```
 
 **Option 3: just the data.** Fetch
-`https://mendus59.github.io/yt-dlp-GUI/embed/project.json` (name, tagline,
+`https://patmendus.com/yt-dlp-GUI/embed/project.json` (name, tagline,
 summary, highlights, tech, links) and render it with your own site's components.
 GitHub Pages sends `Access-Control-Allow-Origin: *`, so it works from any domain.

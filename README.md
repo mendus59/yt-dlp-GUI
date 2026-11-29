@@ -1,7 +1,7 @@
 # YT Downloader (yt-dlp GUI)
 
 <!-- site-summary:start -->
-<!-- This section is this project's card on https://mendus59.github.io and is copied there daily.
+<!-- This section is this project's card on https://patmendus.com and is copied there daily.
      Keep it true of what's on main: one plain-text summary line (max 160 characters), then 1-6 short bullets.
      See CLAUDE.md ("Site summary"). -->
 A free Windows desktop app that puts a simple window on top of yt-dlp, with a web app that opens it with your settings filled in.
@@ -20,7 +20,7 @@ A free Windows desktop app that puts a simple window on top of
 [yt-dlp](https://github.com/yt-dlp/yt-dlp), plus a GitHub Pages web app that
 opens the desktop app with your settings filled in.
 
-- **Web app:** https://mendus59.github.io/yt-dlp-GUI/
+- **Web app:** https://patmendus.com/yt-dlp-GUI/
 - **Download:** [YT-Downloader.exe](https://github.com/mendus59/yt-dlp-GUI/releases/latest/download/YT-Downloader.exe) (Windows 10/11, ~60 MB, no install)
 
 ## Features

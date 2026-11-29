@@ -1,7 +1,7 @@
 /*
  * <ytdlp-gui-card> : drop-in project card for a personal website.
  *
- *   <script src="https://mendus59.github.io/yt-dlp-GUI/embed/embed.js" defer></script>
+ *   <script src="https://patmendus.com/yt-dlp-GUI/embed/embed.js" defer></script>
  *   <ytdlp-gui-card></ytdlp-gui-card>
  *
  * Attributes (all optional):
@@ -15,7 +15,7 @@
  */
 (() => {
   const BASE = new URL('.', document.currentScript ? document.currentScript.src
-                                                   : 'https://mendus59.github.io/yt-dlp-GUI/embed/');
+                                                   : 'https://patmendus.com/yt-dlp-GUI/embed/');
   let dataPromise;
   const load = () => dataPromise ||= fetch(new URL('project.json', BASE)).then(r => {
     if (!r.ok) throw new Error(r.status);
@@ -33,7 +33,7 @@
       let d;
       try { d = await load(); }
       catch {
-        root.innerHTML = '<a href="https://mendus59.github.io/yt-dlp-GUI/">YT Downloader</a>';
+        root.innerHTML = '<a href="https://patmendus.com/yt-dlp-GUI/">YT Downloader</a>';
         return;
       }
       const theme = this.getAttribute('theme') || 'auto';
