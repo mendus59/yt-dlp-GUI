@@ -12,9 +12,9 @@
   ],
   "tech": ["Python", "Tkinter", "yt-dlp", "PyInstaller", "GitHub Actions", "GitHub Pages", "JavaScript"],
   "links": {
-    "site": "https://mendus59.github.io/yt-dlp-GUI/",
+    "site": "https://patmendus.com/yt-dlp-GUI/",
     "source": "https://github.com/mendus59/yt-dlp-GUI",
     "download": "https://github.com/mendus59/yt-dlp-GUI/releases/latest/download/YT-Downloader.exe"
   },
-  "image": "https://mendus59.github.io/yt-dlp-GUI/embed/icon.svg"
+  "image": "https://patmendus.com/yt-dlp-GUI/embed/icon.svg"
 }
